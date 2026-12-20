@@ -87,7 +87,6 @@ for user_input in test_inputs:
     print(f"Input: {user_input}")
     print(f"Intent: {result.strip()}\n")
 
-
 #Pattern 3 - Self-consistency
 #Asking the same questions multiple times and take the majority answer.
 #Dramatically reduces hallucination on factual questions.
